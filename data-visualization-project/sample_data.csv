@@ -1,0 +1,31 @@
+Order Date,Region,Product,Channel,Units,Revenue,Discount
+2024-01-05,North,Desk Lamp,Online,12,840,0.05
+2024-01-12,South,Notebook,Store,35,525,0.00
+2024-01-22,East,Desk Lamp,Store,9,630,0.10
+2024-02-03,West,Water Bottle,Online,18,540,0.05
+2024-02-14,North,Notebook,Online,28,420,0.00
+2024-02-26,South,Desk Lamp,Store,15,1050,0.08
+2024-03-04,East,Water Bottle,Store,24,720,0.00
+2024-03-18,West,Notebook,Online,31,465,0.05
+2024-03-27,North,Water Bottle,Online,21,630,0.03
+2024-04-02,South,Notebook,Store,40,600,0.00
+2024-04-11,East,Desk Lamp,Online,11,770,0.05
+2024-04-24,West,Water Bottle,Store,16,480,0.10
+2024-05-06,North,Desk Lamp,Store,14,980,0.00
+2024-05-15,South,Water Bottle,Online,27,810,0.05
+2024-05-28,East,Notebook,Online,33,495,0.00
+2024-06-08,West,Desk Lamp,Store,8,560,0.12
+2024-06-17,North,Notebook,Online,38,570,0.00
+2024-06-25,South,Desk Lamp,Online,17,1190,0.04
+2024-07-03,East,Water Bottle,Store,22,660,0.00
+2024-07-19,West,Notebook,Online,29,435,0.05
+2024-08-01,North,Water Bottle,Store,25,750,0.02
+2024-08-13,South,Notebook,Online,34,510,0.00
+2024-08-27,East,Desk Lamp,Store,13,910,0.07
+2024-09-09,West,Water Bottle,Online,20,600,0.00
+2024-09-21,North,Desk Lamp,Online,16,1120,0.05
+2024-10-04,South,Water Bottle,Store,30,900,0.03
+2024-10-16,East,Notebook,Online,37,555,0.00
+2024-11-02,West,Desk Lamp,Store,10,700,0.08
+2024-11-14,North,Notebook,Store,42,630,0.00
+2024-12-06,South,Desk Lamp,Online,19,1330,0.05
